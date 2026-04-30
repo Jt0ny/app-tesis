@@ -1,0 +1,578 @@
+{
+  "materia_prima": [
+    {
+      "variedad": "ALOHA",
+      "cantidad_total": 2642,
+      "fecha_ingreso": "2026-04-30",
+      "id": "CUgwC6YhPZQ"
+    },
+    {
+      "variedad": "ALSTROEMERIA",
+      "cantidad_total": 598,
+      "fecha_ingreso": "2026-04-30",
+      "id": "zjiK_XdqpUA"
+    },
+    {
+      "variedad": "ANDES WHITE",
+      "cantidad_total": 190,
+      "fecha_ingreso": "2026-04-30",
+      "id": "EbPbb4xrECI"
+    },
+    {
+      "variedad": "ANDREA",
+      "cantidad_total": 3523,
+      "fecha_ingreso": "2026-04-30",
+      "id": "QqHHRSXY8fM"
+    },
+    {
+      "variedad": "ANTONIA",
+      "cantidad_total": 2196,
+      "fecha_ingreso": "2026-04-30",
+      "id": "vfR_wW7SZ74"
+    },
+    {
+      "variedad": "ATOMIC",
+      "cantidad_total": 2808,
+      "fecha_ingreso": "2026-04-30",
+      "id": "iLz0YNHgFsQ"
+    },
+    {
+      "variedad": "AVALANCHE",
+      "cantidad_total": 2296,
+      "fecha_ingreso": "2026-04-30",
+      "id": "zDXm9InNHXw"
+    },
+    {
+      "variedad": "ALL 4-LOVE",
+      "cantidad_total": 2853,
+      "fecha_ingreso": "2026-04-30",
+      "id": "hTuAEV97Bcg"
+    },
+    {
+      "variedad": "BABY BLUE",
+      "cantidad_total": 64,
+      "fecha_ingreso": "2026-04-30",
+      "id": "K9sCxRX9Xx0"
+    },
+    {
+      "variedad": "BLUEBERRY",
+      "cantidad_total": 816,
+      "fecha_ingreso": "2026-04-30",
+      "id": "mewODFjXwbA"
+    },
+    {
+      "variedad": "BLUEZ",
+      "cantidad_total": 1287,
+      "fecha_ingreso": "2026-04-30",
+      "id": "RP-xnr-p3X8"
+    },
+    {
+      "variedad": "BOUNTY WAY",
+      "cantidad_total": 2589,
+      "fecha_ingreso": "2026-04-30",
+      "id": "tWCen6K97BE"
+    },
+    {
+      "variedad": "BRIGHTON",
+      "cantidad_total": 2831,
+      "fecha_ingreso": "2026-04-30",
+      "id": "du_zsjHa6sc"
+    },
+    {
+      "variedad": "BUMBLE BEE",
+      "cantidad_total": 1738,
+      "fecha_ingreso": "2026-04-30",
+      "id": "9SJ7ll7-uz4"
+    },
+    {
+      "variedad": "CABARET",
+      "cantidad_total": 2243,
+      "fecha_ingreso": "2026-04-30",
+      "id": "6IHDOr0PWg0"
+    },
+    {
+      "variedad": "CANDLELIGHT",
+      "cantidad_total": 2791,
+      "fecha_ingreso": "2026-04-30",
+      "id": "EgPtidYvng8"
+    },
+    {
+      "variedad": "CANDY X-PRESSION",
+      "cantidad_total": 2979,
+      "fecha_ingreso": "2026-04-30",
+      "id": "v6WTa2vdcv0"
+    },
+    {
+      "variedad": "CHERRY BRANDY",
+      "cantidad_total": 2183,
+      "fecha_ingreso": "2026-04-30",
+      "id": "jBud_Tl7sx0"
+    },
+    {
+      "variedad": "CONSTANZA",
+      "cantidad_total": 5073,
+      "fecha_ingreso": "2026-04-30",
+      "id": "l9RRIr4ksdo"
+    },
+    {
+      "variedad": "COUNTRY CANDY",
+      "cantidad_total": 988,
+      "fecha_ingreso": "2026-04-30",
+      "id": "sjnVJR79Axo"
+    },
+    {
+      "variedad": "CREAM ESPERANCE",
+      "cantidad_total": 1960,
+      "fecha_ingreso": "2026-04-30",
+      "id": "V5_fuFfw-vU"
+    },
+    {
+      "variedad": "CRISANTEMO",
+      "cantidad_total": 256,
+      "fecha_ingreso": "2026-04-30",
+      "id": "fyHxU4uAjxQ"
+    },
+    {
+      "variedad": "DRAGONFLY",
+      "cantidad_total": 2799,
+      "fecha_ingreso": "2026-04-30",
+      "id": "fmvHeMh_WSQ"
+    },
+    {
+      "variedad": "DYNAMIC",
+      "cantidad_total": 14782,
+      "fecha_ingreso": "2026-04-30",
+      "id": "IeIHsRjVFS0"
+    },
+    {
+      "variedad": "ESPERANCE",
+      "cantidad_total": 3012,
+      "fecha_ingreso": "2026-04-30",
+      "id": "8NImkEftBnw"
+    },
+    {
+      "variedad": "EUCALIPTO",
+      "cantidad_total": 16,
+      "fecha_ingreso": "2026-04-30",
+      "id": "jwYvPnwbnG8"
+    },
+    {
+      "variedad": "EXPLORER",
+      "cantidad_total": 18537,
+      "fecha_ingreso": "2026-04-30",
+      "id": "SHBQWAYj3UY"
+    },
+    {
+      "variedad": "FASCINATION",
+      "cantidad_total": 1702,
+      "fecha_ingreso": "2026-04-30",
+      "id": "utWH8EHtT8A"
+    },
+    {
+      "variedad": "FATIMA",
+      "cantidad_total": 797,
+      "fecha_ingreso": "2026-04-30",
+      "id": "SdP3cm19VWM"
+    },
+    {
+      "variedad": "FORTUNE",
+      "cantidad_total": 6954,
+      "fecha_ingreso": "2026-04-30",
+      "id": "71Ko096Ivy0"
+    },
+    {
+      "variedad": "FREE SPIRIT",
+      "cantidad_total": 4136,
+      "fecha_ingreso": "2026-04-30",
+      "id": "suoADDiL0ys"
+    },
+    {
+      "variedad": "FREEDOM",
+      "cantidad_total": 11740,
+      "fecha_ingreso": "2026-04-30",
+      "id": "t90hH6-q6PU"
+    },
+    {
+      "variedad": "FULL MONTY",
+      "cantidad_total": 5514,
+      "fecha_ingreso": "2026-04-30",
+      "id": "VZOhyjOA1ww"
+    },
+    {
+      "variedad": "GREEN FASHION",
+      "cantidad_total": 3552,
+      "fecha_ingreso": "2026-04-30",
+      "id": "EasqTeZ8jOQ"
+    },
+    {
+      "variedad": "GYPSOPHILLA",
+      "cantidad_total": 3035,
+      "fecha_ingreso": "2026-04-30",
+      "id": "m2QpVR4pW34"
+    },
+    {
+      "variedad": "HELIANA ORANGE",
+      "cantidad_total": 1865,
+      "fecha_ingreso": "2026-04-30",
+      "id": "0nS6M91DW_8"
+    },
+    {
+      "variedad": "HIGH & MAGIC",
+      "cantidad_total": 928,
+      "fecha_ingreso": "2026-04-30",
+      "id": "wc3Hh3sqUag"
+    },
+    {
+      "variedad": "HIGH & YELLOW MAGIC",
+      "cantidad_total": 1442,
+      "fecha_ingreso": "2026-04-30",
+      "id": "K6VGTKeX7XY"
+    },
+    {
+      "variedad": "HOT MERENGUE",
+      "cantidad_total": 1890,
+      "fecha_ingreso": "2026-04-30",
+      "id": "lxBLiIGGfTE"
+    },
+    {
+      "variedad": "IGUAZU",
+      "cantidad_total": 6314,
+      "fecha_ingreso": "2026-04-30",
+      "id": "FWx1_qQ-hS0"
+    },
+    {
+      "variedad": "ILSE",
+      "cantidad_total": 2686,
+      "fecha_ingreso": "2026-04-30",
+      "id": "trMKjqZLsEY"
+    },
+    {
+      "variedad": "JUICY XPRESSION",
+      "cantidad_total": 2744,
+      "fecha_ingreso": "2026-04-30",
+      "id": "vdOTpKiuxXI"
+    },
+    {
+      "variedad": "KAHALA",
+      "cantidad_total": 4510,
+      "fecha_ingreso": "2026-04-30",
+      "id": "SjYXlbcU7aQ"
+    },
+    {
+      "variedad": "LEGEND",
+      "cantidad_total": 2465,
+      "fecha_ingreso": "2026-04-30",
+      "id": "tI4lgh61xuM"
+    },
+    {
+      "variedad": "LOLA",
+      "cantidad_total": 4390,
+      "fecha_ingreso": "2026-04-30",
+      "id": "igbLKqQJnU0"
+    },
+    {
+      "variedad": "LOLITA",
+      "cantidad_total": 2026,
+      "fecha_ingreso": "2026-04-30",
+      "id": "SsfIyvtbTIE"
+    },
+    {
+      "variedad": "MAMMA MIA",
+      "cantidad_total": 3692,
+      "fecha_ingreso": "2026-04-30",
+      "id": "KlT-vFy9qq8"
+    },
+    {
+      "variedad": "MANDALA",
+      "cantidad_total": 1348,
+      "fecha_ingreso": "2026-04-30",
+      "id": "5Yy11BVz_FE"
+    },
+    {
+      "variedad": "MANDARIN X-PRESSION",
+      "cantidad_total": 469,
+      "fecha_ingreso": "2026-04-30",
+      "id": "8o5f0hH1cBc"
+    },
+    {
+      "variedad": "MAYRA'S ROSE PEACH",
+      "cantidad_total": 898,
+      "fecha_ingreso": "2026-04-30",
+      "id": "Z6Ki-aoVlI4"
+    },
+    {
+      "variedad": "MOMENTUM",
+      "cantidad_total": 1061,
+      "fecha_ingreso": "2026-04-30",
+      "id": "v7yA4M5zrs4"
+    },
+    {
+      "variedad": "MONDIAL",
+      "cantidad_total": 22987,
+      "fecha_ingreso": "2026-04-30",
+      "id": "nA6ZbIYzg90"
+    },
+    {
+      "variedad": "MONTECITO VASE",
+      "cantidad_total": 14,
+      "fecha_ingreso": "2026-04-30",
+      "id": "4opFLjajsg4"
+    },
+    {
+      "variedad": "MOODY BLUES",
+      "cantidad_total": 6663,
+      "fecha_ingreso": "2026-04-30",
+      "id": "FAl71qm4uEU"
+    },
+    {
+      "variedad": "NAUTICA",
+      "cantidad_total": 4175,
+      "fecha_ingreso": "2026-04-30",
+      "id": "EXd6vjwGJvo"
+    },
+    {
+      "variedad": "NEWSFLASH",
+      "cantidad_total": 2760,
+      "fecha_ingreso": "2026-04-30",
+      "id": "EhiWfaIxzKE"
+    },
+    {
+      "variedad": "NEXUS",
+      "cantidad_total": 3104,
+      "fecha_ingreso": "2026-04-30",
+      "id": "KEthMmzx5PY"
+    },
+    {
+      "variedad": "NINA",
+      "cantidad_total": 5685,
+      "fecha_ingreso": "2026-04-30",
+      "id": "phf0ydh5XKk"
+    },
+    {
+      "variedad": "OPALA",
+      "cantidad_total": 4930,
+      "fecha_ingreso": "2026-04-30",
+      "id": "BK_ZKUkNhEA"
+    },
+    {
+      "variedad": "ORANGE CRUSH",
+      "cantidad_total": 2257,
+      "fecha_ingreso": "2026-04-30",
+      "id": "ua5UsiUnzWE"
+    },
+    {
+      "variedad": "ORANGE ONLY",
+      "cantidad_total": 936,
+      "fecha_ingreso": "2026-04-30",
+      "id": "Lz4sj7yHIJ4"
+    },
+    {
+      "variedad": "PALOMA",
+      "cantidad_total": 5683,
+      "fecha_ingreso": "2026-04-30",
+      "id": "1a2DnRr4NY8"
+    },
+    {
+      "variedad": "PEACH AVALANCHE",
+      "cantidad_total": 9618,
+      "fecha_ingreso": "2026-04-30",
+      "id": "B21O_VrBlRA"
+    },
+    {
+      "variedad": "PEARL AVALANCHE",
+      "cantidad_total": 2117,
+      "fecha_ingreso": "2026-04-30",
+      "id": "8GXYBm4iHu0"
+    },
+    {
+      "variedad": "PINK AVALANCHE",
+      "cantidad_total": 2891,
+      "fecha_ingreso": "2026-04-30",
+      "id": "8ezVsIEdRVk"
+    },
+    {
+      "variedad": "PINK FLOYD",
+      "cantidad_total": 13235,
+      "fecha_ingreso": "2026-04-30",
+      "id": "5tNVMaWco14"
+    },
+    {
+      "variedad": "PINK MONDIAL",
+      "cantidad_total": 2858,
+      "fecha_ingreso": "2026-04-30",
+      "id": "lH6rcgDrHBY"
+    },
+    {
+      "variedad": "PINK PUMA",
+      "cantidad_total": 2051,
+      "fecha_ingreso": "2026-04-30",
+      "id": "rgkuELU_Klk"
+    },
+    {
+      "variedad": "PINK X-PRESSION",
+      "cantidad_total": 1683,
+      "fecha_ingreso": "2026-04-30",
+      "id": "oke9udOino8"
+    },
+    {
+      "variedad": "PLAYA BLANCA",
+      "cantidad_total": 6244,
+      "fecha_ingreso": "2026-04-30",
+      "id": "bWkOYBqVgnA"
+    },
+    {
+      "variedad": "PRINCESS CROWN",
+      "cantidad_total": 6135,
+      "fecha_ingreso": "2026-04-30",
+      "id": "HOaUSRGuv-A"
+    },
+    {
+      "variedad": "PURPLE MOON",
+      "cantidad_total": 2377,
+      "fecha_ingreso": "2026-04-30",
+      "id": "EnsVGQW4TaA"
+    },
+    {
+      "variedad": "REDIANT",
+      "cantidad_total": 1897,
+      "fecha_ingreso": "2026-04-30",
+      "id": "YqVn-hU0KJI"
+    },
+    {
+      "variedad": "RUSCUS",
+      "cantidad_total": 513,
+      "fecha_ingreso": "2026-04-30",
+      "id": "6YajZQ26bO0"
+    },
+    {
+      "variedad": "SAGA",
+      "cantidad_total": 3002,
+      "fecha_ingreso": "2026-04-30",
+      "id": "x55H3Iu0W-0"
+    },
+    {
+      "variedad": "SCANDAL",
+      "cantidad_total": 3124,
+      "fecha_ingreso": "2026-04-30",
+      "id": "CMl7OBpxo0Q"
+    },
+    {
+      "variedad": "SCARLATTA",
+      "cantidad_total": 285,
+      "fecha_ingreso": "2026-04-30",
+      "id": "4iIIlx9lg8U"
+    },
+    {
+      "variedad": "SEA WALTZ",
+      "cantidad_total": 30,
+      "fecha_ingreso": "2026-04-30",
+      "id": "PCU3XP8bVB8"
+    },
+    {
+      "variedad": "SECRET GARDEN",
+      "cantidad_total": 4503,
+      "fecha_ingreso": "2026-04-30",
+      "id": "k28jNB_5Qi0"
+    },
+    {
+      "variedad": "SERENE LAVENDER",
+      "cantidad_total": 200,
+      "fecha_ingreso": "2026-04-30",
+      "id": "5etVgzTdB64"
+    },
+    {
+      "variedad": "SHIMMER",
+      "cantidad_total": 4658,
+      "fecha_ingreso": "2026-04-30",
+      "id": "zgItgHeRt48"
+    },
+    {
+      "variedad": "SHUKRANI",
+      "cantidad_total": 1294,
+      "fecha_ingreso": "2026-04-30",
+      "id": "5dV5iraCGI4"
+    },
+    {
+      "variedad": "SILANTOI",
+      "cantidad_total": 3424,
+      "fecha_ingreso": "2026-04-30",
+      "id": "ODY-YzpFGTQ"
+    },
+    {
+      "variedad": "SKY WALTZ LIGHT BLUE",
+      "cantidad_total": 180,
+      "fecha_ingreso": "2026-04-30",
+      "id": "JA3Ff9KJRag"
+    },
+    {
+      "variedad": "SPRAY",
+      "cantidad_total": 402,
+      "fecha_ingreso": "2026-04-30",
+      "id": "o_TDdWm7tBM"
+    },
+    {
+      "variedad": "SWEET AVALANCHE",
+      "cantidad_total": 2141,
+      "fecha_ingreso": "2026-04-30",
+      "id": "_Hx-OZCywYQ"
+    },
+    {
+      "variedad": "SWEETNESS",
+      "cantidad_total": 2192,
+      "fecha_ingreso": "2026-04-30",
+      "id": "s9n-r63-2_U"
+    },
+    {
+      "variedad": "TIBET",
+      "cantidad_total": 9720,
+      "fecha_ingreso": "2026-04-30",
+      "id": "gWP4aLxZrF4"
+    },
+    {
+      "variedad": "TOFFEE",
+      "cantidad_total": 1557,
+      "fecha_ingreso": "2026-04-30",
+      "id": "1qH3V_oQOrs"
+    },
+    {
+      "variedad": "TWILIGHT",
+      "cantidad_total": 2683,
+      "fecha_ingreso": "2026-04-30",
+      "id": "7p8yqGekSSw"
+    },
+    {
+      "variedad": "TYCOON",
+      "cantidad_total": 1607,
+      "fecha_ingreso": "2026-04-30",
+      "id": "o_gwSyyzzsg"
+    },
+    {
+      "variedad": "VENDELA",
+      "cantidad_total": 5081,
+      "fecha_ingreso": "2026-04-30",
+      "id": "e6vfKD-njP0"
+    },
+    {
+      "variedad": "WHITE XPRESSION",
+      "cantidad_total": 964,
+      "fecha_ingreso": "2026-04-30",
+      "id": "_P93e3NjGis"
+    },
+    {
+      "variedad": "WILD CROWN",
+      "cantidad_total": 1317,
+      "fecha_ingreso": "2026-04-30",
+      "id": "sznqqn9HUVY"
+    },
+    {
+      "variedad": "TOTALS",
+      "cantidad_total": 319385,
+      "fecha_ingreso": "2026-04-30",
+      "id": "0JsaXp4wwQk"
+    }
+  ],
+  "materiales": [],
+  "recetas": [],
+  "pedidos": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
