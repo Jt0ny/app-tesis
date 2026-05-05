@@ -11,80 +11,88 @@
         {{ mensaje.texto }}
       </div>
 
-      <div class="upload-card">
-        <label class="input-label">Importar Reporte de Producción (.xls / .xlsx)</label>
-        <input type="file" @change="handleFileUpload" accept=".xls, .xlsx" :disabled="cargando" class="file-input" />
-        <p class="helper-text">Formatos soportados: .xls, .xlsx</p>
-      </div>
-
-      <!-- Vista previa de datos -->
-      <div v-if="datosProcesados.length > 0" class="preview-card">
-        <div class="preview-header">
-          <p><strong>{{ datosProcesados.length }}</strong> variedades encontradas</p>
-        </div>
-
-        <table class="preview-table">
-          <thead>
-            <tr>
-              <th>Variedad</th>
-              <th>Tallos Consolidados</th>
-              <th>Fecha</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr v-for="(item, index) in datosProcesados" :key="index">
-              <td class="variety">{{ item.variedad }}</td>
-              <td>{{ item.cantidad_total }} tallos</td>
-              <td>{{ item.fecha_ingreso }}</td>
-            </tr>
-          </tbody>
-        </table>
-
-        <div class="actions">
-          <button @click="limpiarDatos" class="btn btn-secondary">Cancelar</button>
-          <button @click="confirmarYSubir" :disabled="cargando" class="btn btn-primary">
-            {{ cargando ? 'Guardando...' : 'Confirmar y Guardar en Inventario' }}
-          </button>
-        </div>
-      </div>
-
-      <!-- Tabla de Inventario Actual -->
-      <div class="inventory-card">
-        <div class="inventory-header">
-          <h2>📦 Inventario Actual</h2>
-          <button @click="cargarInventario" :disabled="cargandoInventario" class="btn btn-refresh">
-            {{ cargandoInventario ? '⟳ Cargando...' : '↻ Actualizar' }}
-          </button>
-        </div>
-
-        <div v-if="cargandoInventario" class="loading-state">
-          <p>Cargando inventario...</p>
-        </div>
-
-        <div v-else-if="inventarioActual.length > 0" class="content-table">
-          <div class="inventory-info">
-            <p><strong>{{ inventarioActual.length }}</strong> variedades en inventario</p>
+      <div class="main-layout" :class="{ 'with-preview': datosProcesados.length > 0 }">
+        <!-- Lado Izquierdo: Carga y Inventario -->
+        <div class="left-panel">
+          <div class="upload-card">
+            <label class="input-label">Importar Reporte de Producción (.xls / .xlsx)</label>
+            <input type="file" @change="handleFileUpload" accept=".xls, .xlsx" :disabled="cargando"
+              class="file-input" />
+            <p class="helper-text">Formatos soportados: .xls, .xlsx</p>
           </div>
-          <table class="inventory-table">
-            <thead>
-              <tr>
-                <th>Variedad</th>
-                <th>Cantidad (Tallos)</th>
-                <th>Fecha Ingreso</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-for="(item, index) in inventarioActual" :key="index">
-                <td class="variety">{{ item.variedad }}</td>
-                <td class="quantity">{{ item.cantidad_total }}</td>
-                <td class="date">{{ formatDate(item.fecha_ingreso) }}</td>
-              </tr>
-            </tbody>
-          </table>
+
+          <!-- Tabla de Inventario Actual -->
+          <div class="inventory-card">
+            <div class="inventory-header">
+              <h2>📦 Inventario Actual</h2>
+              <button @click="cargarInventario" :disabled="cargandoInventario" class="btn btn-refresh">
+                {{ cargandoInventario ? '⟳ Cargando...' : '↻ Actualizar' }}
+              </button>
+            </div>
+
+            <div v-if="cargandoInventario" class="loading-state">
+              <p>Cargando inventario...</p>
+            </div>
+
+            <div v-else-if="inventarioActual.length > 0" class="content-table">
+              <div class="inventory-info">
+                <p><strong>{{ inventarioActual.length }}</strong> variedades en inventario</p>
+              </div>
+              <table class="inventory-table">
+                <thead>
+                  <tr>
+                    <th>Variedad</th>
+                    <th>Cantidad (Tallos)</th>
+                    <th>Fecha Ingreso</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr v-for="(item, index) in inventarioActual" :key="index">
+                    <td class="variety">{{ item.variedad }}</td>
+                    <td class="quantity">{{ item.cantidad_total }}</td>
+                    <td class="date">{{ formatDate(item.fecha_ingreso) }}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div v-else class="empty-state">
+              <p>📭 No hay datos en el inventario</p>
+            </div>
+          </div>
         </div>
 
-        <div v-else class="empty-state">
-          <p>📭 No hay datos en el inventario</p>
+        <!-- Lado Derecho: Vista previa de datos -->
+        <div v-if="datosProcesados.length > 0" class="right-panel">
+          <div class="preview-card">
+            <div class="preview-header">
+              <p><strong>{{ datosProcesados.length }}</strong> variedades encontradas</p>
+            </div>
+
+            <table class="preview-table">
+              <thead>
+                <tr>
+                  <th>Variedad</th>
+                  <th>Tallos Consolidados</th>
+                  <th>Fecha</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="(item, index) in datosProcesados" :key="index">
+                  <td class="variety">{{ item.variedad }}</td>
+                  <td>{{ item.cantidad_total }} tallos</td>
+                  <td>{{ item.fecha_ingreso }}</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="actions">
+              <button @click="limpiarDatos" class="btn btn-secondary">Cancelar</button>
+              <button @click="confirmarYSubir" :disabled="cargando" class="btn btn-primary">
+                {{ cargando ? 'Guardando...' : 'Confirmar y Guardar en Inventario' }}
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -114,7 +122,7 @@ const mostrarMensaje = (tipo, texto, duracion = 5000) => {
 const cargarInventario = async () => {
   cargandoInventario.value = true;
   try {
-    const datos = await materiaPrimaClient.getAll();
+    const datos = await materiaPrimaClient.obtenerMateriaPrima();
     inventarioActual.value = datos || [];
     mostrarMensaje('exito', `✓ Inventario cargado (${inventarioActual.value.length} variedades)`, 3000);
   } catch (error) {
@@ -330,7 +338,7 @@ const confirmarYSubir = async () => {
 
     for (const item of datosProcesados.value) {
       try {
-        await materiaPrimaClient.create(item);
+        await materiaPrimaClient.cargarMateriaPrima(item);
         conteoExitoso++;
       } catch (error) {
         console.error('Error al guardar:', item, error);
@@ -369,7 +377,30 @@ const confirmarYSubir = async () => {
 
 .content-wrap {
   width: 100%;
-  max-width: 1000px;
+  max-width: 1400px;
+}
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.main-layout.with-preview {
+  grid-template-columns: 1fr 1fr;
+}
+
+.left-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .title {
@@ -848,6 +879,11 @@ const confirmarYSubir = async () => {
 
   .content-wrap {
     max-width: 100%;
+  }
+
+  .main-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .title {

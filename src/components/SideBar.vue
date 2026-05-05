@@ -15,12 +15,12 @@
           <span v-if="!isCollapsed">Dashboard</span>
         </li>
 
-        <li :class="{ active: vista === 'usuarios' }" @click="vista = 'usuarios'">
+        <li :class="{ active: vista === 'inventarioMP' }" @click="vista = 'inventarioMP'">
           <span>👤</span>
           <span v-if="!isCollapsed">Inventario MP</span>
         </li>
 
-        <li :class="{ active: vista === 'reportes' }" @click="vista = 'reportes'">
+        <li :class="{ active: vista === 'inventarioM' }" @click="vista = 'inventarioM'">
           <span>📊</span>
           <span v-if="!isCollapsed">Inventario M</span>
         </li>
@@ -36,8 +36,8 @@
     <!-- Contenido dinámico -->
     <main class="contenido">
       <h1 v-if="vista === 'dashboard'">Dashboard</h1>
-      <CargaExcel v-if="vista === 'usuarios'" />
-      <h1 v-if="vista === 'reportes'">Reportes</h1>
+      <CargaMPrima v-if="vista === 'inventarioMP'" />
+      <CargaMaterial v-if="vista === 'inventarioM'" />
       <h1 v-if="vista === 'config'">Configuración</h1>
     </main>
 
@@ -45,13 +45,17 @@
 </template>
 
 <script>
-import CargaExcel from './cargaExcel.vue'
+
+import CargaMPrima from './cargaMPrima.vue'
+import CargaMaterial from './CargaMaterial.vue';
 
 export default {
   name: "SidebarLayout",
   components: {
-    CargaExcel
+    CargaMPrima,
+    CargaMaterial
   },
+
   data() {
     return {
       isCollapsed: false,
