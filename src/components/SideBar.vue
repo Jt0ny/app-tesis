@@ -27,7 +27,7 @@
 
         <li :class="{ active: vista === 'config' }" @click="vista = 'config'">
           <span>⚙️</span>
-          <span v-if="!isCollapsed">Configuración</span>
+          <span v-if="!isCollapsed">Crear Receta</span>
         </li>
       </ul>
 
@@ -38,7 +38,7 @@
       <h1 v-if="vista === 'dashboard'">Dashboard</h1>
       <CargaMPrima v-if="vista === 'inventarioMP'" />
       <CargaMaterial v-if="vista === 'inventarioM'" />
-      <h1 v-if="vista === 'config'">Configuración</h1>
+      <CrearReceta v-if="vista === 'config'" />
     </main>
 
   </div>
@@ -48,12 +48,14 @@
 
 import CargaMPrima from './cargaMPrima.vue'
 import CargaMaterial from './CargaMaterial.vue';
+import CrearReceta from './CrearReceta.vue';
 
 export default {
   name: "SidebarLayout",
   components: {
     CargaMPrima,
-    CargaMaterial
+    CargaMaterial,
+    CrearReceta
   },
 
   data() {

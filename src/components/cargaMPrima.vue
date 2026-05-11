@@ -475,6 +475,8 @@ export default {
 .preview-card {
   overflow: hidden;
   margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
 }
 
 .preview-header {
@@ -491,11 +493,23 @@ export default {
   width: 100%;
   border-collapse: collapse;
   font-size: 14px;
+  display: block;
+  max-height: 400px;
+  overflow-y: auto;
 }
 
 .preview-table thead {
   background: var(--primary);
   color: white;
+  display: table;
+  width: calc(100% - 17px);
+}
+
+.preview-table tbody {
+  display: block;
+  overflow-y: auto;
+  max-height: 350px;
+  width: 100%;
 }
 
 .preview-table th {
@@ -757,6 +771,8 @@ export default {
 
 .content-table {
   padding: 20px;
+  overflow-y: auto;
+  max-height: 400px;
 }
 
 .inventory-info {
@@ -776,11 +792,17 @@ export default {
   width: 100%;
   border-collapse: collapse;
   font-size: 14px;
+  display: table;
 }
 
 .inventory-table thead {
   background: var(--primary);
   color: white;
+  display: table-header-group;
+}
+
+.inventory-table tbody {
+  display: table-row-group;
 }
 
 .inventory-table th {

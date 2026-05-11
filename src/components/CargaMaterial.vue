@@ -260,6 +260,15 @@ export default {
   cursor: pointer;
 }
 
+.btn-refresh {
+  padding: 6px 12px;
+  background: #4ade80;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
 .inventory-card {
   background: white;
   border-radius: 10px;

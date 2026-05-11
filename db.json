@@ -573,19 +573,64 @@
   ],
   "materiales": [
     {
-      "nombre": "Ligas",
-      "cantidad": 88,
-      "descripcion": "Para las rosas",
-      "id": "J29b7K_gyb8"
-    },
-    {
-      "nombre": "Ligas",
-      "cantidad": 50,
-      "descripcion": "Para las rosas",
-      "id": "RCeyv_9771w"
+      "nombre": "Carton",
+      "cantidad": 500,
+      "descripcion": "Carton para buquet",
+      "id": "k2yIynttTGU"
     }
   ],
-  "recetas": [],
+  "recetas": [
+    {
+      "nombre": "Ramo 1",
+      "instrucciones": "Armar de forma uniforme",
+      "materiales": [
+        {
+          "id": "J29b7K_gyb8",
+          "nombre": "Ligas",
+          "cantidad": 1,
+          "disponible": 88,
+          "tipo": "material"
+        }
+      ],
+      "materia_prima": [
+        {
+          "id": "CUgwC6YhPZQ",
+          "nombre": "ALOHA",
+          "cantidad": 8,
+          "disponible": 2642,
+          "tipo": "materia_prima"
+        }
+      ],
+      "total_items": 2,
+      "fecha_creacion": "2026-05-06T18:11:36.190Z",
+      "id": "zOg6tvkpvSI"
+    },
+    {
+      "nombre": "Ramo 2",
+      "instrucciones": "Bien hecho",
+      "materiales": [
+        {
+          "id": "J29b7K_gyb8",
+          "nombre": "Ligas",
+          "cantidad": 1,
+          "disponible": 88,
+          "tipo": "material"
+        }
+      ],
+      "materia_prima": [
+        {
+          "id": "CUgwC6YhPZQ",
+          "nombre": "ALOHA",
+          "cantidad": 1,
+          "disponible": 2642,
+          "tipo": "materia_prima"
+        }
+      ],
+      "total_items": 2,
+      "fecha_creacion": "2026-05-06T18:20:53.069Z",
+      "id": "YRO8nIr0qWg"
+    }
+  ],
   "pedidos": [],
   "$schema": "./node_modules/json-server/schema.json"
 }
