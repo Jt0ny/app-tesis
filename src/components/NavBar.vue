@@ -7,17 +7,15 @@
         <img src="../assets/img/logo-t.png" alt="logo" />
       </div>
 
-      <!-- Menú -->
+      <!-- Menú-->
       <ul class="menu">
-        <li class="active">INICIO</li>
-        <li>PRECIOS</li>
-        <li>DEMO</li>
-        <li>CONTACTOS</li>
-      </ul>
+        <li class="active">Gestion de manufactura</li>
+      </ul> 
+     
 
       <!-- Botón -->
       <div class="acciones">
-        <button class="btn" type="button" @click="$emit('ingresar')">Ingresar</button>
+        <button class="btn" type="button" @click="onAction">{{ buttonLabel }}</button>
       </div>
 
     </nav>
@@ -27,7 +25,34 @@
 <script>
 export default {
   name: "Navbar",
-  emits: ['ingresar']
+  emits: ['ingresar', 'logout'],
+  data() {
+    return {
+      rol: null
+    }
+  },
+  computed: {
+    isLogged() {
+      return !!this.rol
+    },
+    buttonLabel() {
+      return this.isLogged ? 'Salir del sistema' : 'Ingresar'
+    }
+  },
+  mounted() {
+    this.rol = localStorage.getItem('rol')
+  },
+  methods: {
+
+    onAction() {
+      if (this.isLogged) {
+        localStorage.removeItem('rol')
+        this.$emit('logout')
+      } else {
+        this.$emit('ingresar')
+      }
+    }
+  }
 }
 </script>
 
@@ -35,36 +60,43 @@ export default {
 .container-nav {
   width: 100%;
   background: var(--secondary);
-  padding: 12px 30px;
-  display: grid;
-  grid-template-columns: auto 1fr auto;
+  padding: 12px clamp(16px, 3vw, 30px);
+  display: block;
   align-items: center;
   box-sizing: border-box;
   box-shadow: var(--shadow-sm);
+}
+
+.navbar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: 'logo menu acciones';
+  align-items: center;
   gap: 20px;
+  min-width: 0;
 }
 
 .logo {
   display: flex;
   align-items: center;
+  flex: 0 0 auto;
+  grid-area: logo;
 }
 
 .logo img {
-  height: 50px;
+  height: clamp(36px, 5vw, 50px);
   object-fit: contain;
-}
-
-.navbar {
-  display: contents;
 }
 
 .menu {
   list-style: none;
   display: flex;
   gap: 30px;
-  justify-self: center;
   margin: 0;
   padding: 0;
+  justify-content: center;
+  min-width: 0;
+  grid-area: menu;
 }
 
 .menu li {
@@ -90,6 +122,8 @@ export default {
 .acciones {
   display: flex;
   gap: 10px;
+  margin-left: auto;
+  grid-area: acciones;
 }
 
 .btn {
@@ -117,24 +151,59 @@ export default {
 
 @media (max-width: 768px) {
   .container-nav {
-    padding: 10px 16px;
+    padding: 10px 14px;
+    min-height: auto;
+  }
+
+  .navbar {
     grid-template-columns: auto 1fr;
+    grid-template-areas:
+      'logo acciones'
+      'menu menu';
+    gap: 10px 12px;
   }
 
   .menu {
-    gap: 16px;
-    font-size: 12px;
+    flex-basis: 100%;
+    justify-content: flex-start;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    white-space: nowrap;
   }
 
   .acciones {
-    grid-column: 1 / -1;
-    justify-self: flex-end;
-    margin-top: 8px;
+    margin-left: 0;
+    justify-self: end;
   }
 
   .btn {
     padding: 8px 14px;
     font-size: 12px;
+  }
+
+  .menu li {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'logo'
+      'acciones'
+      'menu';
+    justify-items: start;
+  }
+
+  .acciones {
+    justify-self: start;
+  }
+
+  .btn {
+    width: 100%;
+    min-width: 0;
   }
 }
 </style>

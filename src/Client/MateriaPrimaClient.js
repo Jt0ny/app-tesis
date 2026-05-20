@@ -1,7 +1,7 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:3000/materia_prima";
-//const API_URL = "http://192.168.1.6:3000/materia_prima";
+//const API_URL = "http://localhost:3000/materia_prima";
+const API_URL = "http://192.168.1.6:3000/materia_prima";
 
 export default {
   async obtenerMateriaPrima() {

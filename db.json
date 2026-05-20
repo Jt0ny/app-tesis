@@ -583,6 +583,24 @@
       "cantidad": 500,
       "descripcion": "Para rosas",
       "id": "Nm5pkk9ZdoE"
+    },
+    {
+      "nombre": "Papel",
+      "cantidad": 1000,
+      "descripcion": "Para flores",
+      "id": "RTG2H-JkQNo"
+    },
+    {
+      "nombre": "A1",
+      "cantidad": 53,
+      "descripcion": "Bnnb",
+      "id": "qmOUq7Ek2z0"
+    },
+    {
+      "nombre": "A2",
+      "cantidad": 53,
+      "descripcion": "Aws dggdd",
+      "id": "C3O3g8_Vwuw"
     }
   ],
   "recetas": [

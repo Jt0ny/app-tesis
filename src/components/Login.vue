@@ -45,35 +45,30 @@ export default {
 }
 </script>
 <style scoped>
-/* Import fuentes  */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400&display=swap');
 
 .container {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 100vw;       /* Ancho de la ventana */
-  min-height: 100vh;  /* Alto de la ventana */
-  /*background-color: #1cc84d; */
-  background: linear-gradient(to top, #67b57a, #20d82f);
+  width: 100%;
+  min-height: 100dvh;
+  background: linear-gradient(to bottom, var(--secondary), var(--primary));
   margin: 0;
-  padding: 0;
-  position: absolute; /* Asegura que se superponga a cualquier margen del body */
-  top: 0;
-  left: 0;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
 }
 
 .formulario {
   display: flex;
   flex-direction: column;
+  width: min(100%, 420px);
   background-color: white;
-  border: none; /* Quitamos el borde negro para usar sombra */
-  padding: 40px;
-  border-radius: 20px; 
-  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-  margin-top: 0; /* Centrado automático por el flex del container */
+  border: none;
+  padding: clamp(24px, 5vw, 40px);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
   gap: 15px;
-  width: 380px;
   align-items: center;
 }
 
@@ -97,14 +92,14 @@ p::before {
 
 .error {
   margin: 0;
-  color: #b42318;
+  color: var(--error);
   font-size: 0.85rem;
   font-family: 'Inter',sans-serif;
 }
 
 input {
   width: 100%;
-  padding: 12px;
+  padding: 12px 16px;
   border: none;
   background-color: #ced4da; /* Gris de los campos en la imagen */
   border-radius: 25px; /* Forma de cápsula */
@@ -129,7 +124,21 @@ button {
 h1 {
   text-align: center;
   font-family: 'Montserrat',sans-serif;
-  font-size: 2rem;
+  font-size: clamp(1.6rem, 4vw, 2rem);
   margin-bottom: 10px;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 16px;
+  }
+
+  .formulario {
+    border-radius: 18px;
+  }
+
+  button {
+    font-size: 16px;
+  }
 }
 </style>

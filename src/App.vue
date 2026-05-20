@@ -1,5 +1,5 @@
 <template>
- <SupervisorPage/>
+ <LoginPage/>
 
 
 </template>

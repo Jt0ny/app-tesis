@@ -87,7 +87,7 @@ export default {
   flex: 1;
   width: 100%;
   background: var(--bg-secondary);
-  min-height: calc(100vh - 80px);
+  min-height: calc(100dvh - 72px);
 }
 
 .sidebar {
@@ -185,7 +185,7 @@ export default {
 
 .contenido {
   flex: 1;
-  padding: 30px;
+  padding: clamp(16px, 3vw, 30px);
   background: var(--bg-secondary);
   overflow-y: auto;
 }
@@ -200,6 +200,7 @@ export default {
 @media (max-width: 768px) {
   .container-side {
     flex-direction: column;
+    min-height: calc(100dvh - 64px);
   }
 
   .sidebar {
@@ -225,6 +226,7 @@ export default {
     flex-direction: row;
     gap: 8px;
     overflow-x: auto;
+    padding-bottom: 4px;
   }
 
   .menu li {
@@ -234,7 +236,7 @@ export default {
 
   .contenido {
     padding: 16px;
-    min-height: calc(100vh - 80px);
+    min-height: auto;
   }
 
   .contenido h1 {
