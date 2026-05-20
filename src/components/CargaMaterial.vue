@@ -24,7 +24,8 @@
           <input v-model="nuevoMaterial.descripcion" type="text" />
 
           <button type="submit" class="btn-submit" :disabled="cargando">
-            {{ cargando ? (modoEdicion ? 'Actualizando...' : 'Guardando...') : (modoEdicion ? 'Actualizar Material' : 'Agregar Material') }}
+            {{ cargando ? (modoEdicion ? 'Actualizando...' : 'Guardando...') : (modoEdicion ? 'Actualizar Material' :
+            'Agregar Material') }}
           </button>
         </form>
       </div>
@@ -34,7 +35,7 @@
         <div class="inventory-header">
           <h2>📦 Inventario Actual</h2>
           <button @click="cargarInventario" class="btn-refresh">
-            🔄 Actualizar
+            ↻ Actualizar
           </button>
         </div>
 
@@ -261,12 +262,16 @@ export default {
 }
 
 .btn-refresh {
-  padding: 6px 12px;
-  background: #4ade80;
+  background: rgba(255, 255, 255, 0.2);
   color: white;
-  border: none;
+  padding: 8px 14px;
   border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 13px;
+  font-weight: 600;
   cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.3px;
 }
 
 .inventory-card {

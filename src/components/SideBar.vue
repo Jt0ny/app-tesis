@@ -25,10 +25,17 @@
           <span v-if="!isCollapsed">Inventario M</span>
         </li>
 
-        <li :class="{ active: vista === 'config' }" @click="vista = 'config'">
+      <li :class="{ active: vista === 'pedidos' }" @click="vista = 'pedidos'">
+          <span>📦</span>
+          <span v-if="!isCollapsed">Pedidos</span>
+        </li>
+
+        <li :class="{ active: vista === 'crearR' }" @click="vista = 'crearR'">
           <span>⚙️</span>
           <span v-if="!isCollapsed">Crear Receta</span>
         </li>
+
+
       </ul>
 
     </aside>
@@ -38,7 +45,8 @@
       <h1 v-if="vista === 'dashboard'">Dashboard</h1>
       <CargaMPrima v-if="vista === 'inventarioMP'" />
       <CargaMaterial v-if="vista === 'inventarioM'" />
-      <CrearReceta v-if="vista === 'config'" />
+      <CrearReceta v-if="vista === 'crearR'" />
+      <CargaPedido v-if="vista === 'pedidos'" />
     </main>
 
   </div>
@@ -49,13 +57,14 @@
 import CargaMPrima from './cargaMPrima.vue'
 import CargaMaterial from './CargaMaterial.vue';
 import CrearReceta from './CrearReceta.vue';
-
+import CargaPedido from './CargaPedido.vue';
 export default {
   name: "SidebarLayout",
   components: {
     CargaMPrima,
     CargaMaterial,
-    CrearReceta
+    CrearReceta,
+    CargaPedido
   },
 
   data() {

@@ -336,6 +336,7 @@ export default {
 .content-wrap {
   width: 100%;
   max-width: 1400px;
+  padding: 24px;
 }
 
 .main-layout {
@@ -346,7 +347,7 @@ export default {
 }
 
 .main-layout.with-preview {
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 360px 1fr;
 }
 
 .left-panel {

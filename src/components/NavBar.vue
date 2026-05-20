@@ -17,7 +17,7 @@
 
       <!-- Botón -->
       <div class="acciones">
-        <button class="btn">SALIR DEL SISTEMA ▼</button>
+        <button class="btn" type="button" @click="$emit('ingresar')">Ingresar</button>
       </div>
 
     </nav>
@@ -26,7 +26,8 @@
 
 <script>
 export default {
-  name: "Navbar"
+  name: "Navbar",
+  emits: ['ingresar']
 }
 </script>
 
